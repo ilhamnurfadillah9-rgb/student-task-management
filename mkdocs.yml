@@ -1,1 +1,48 @@
-site_name: My Docs
+site_name: Dokumentasi Sistem Student Task Management
+site_description: Dokumentasi implementasi, pelatihan pengguna, dan transfer knowledge
+site_url: https://ilhamnurfadillah9-rgb.github.io/student-task-management/
+
+theme:
+  name: material
+  language: id
+  palette:
+    primary: indigo
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - tables
+  - attr_list
+  - md_in_html
+
+nav:
+  - Beranda: index.md
+  - Dokumentasi Teknis:
+      - Arsitektur dan Kebutuhan: dokumentasi-teknis/arsitektur.md
+      - Dokumentasi API: dokumentasi-teknis/api.md
+      - Deployment Guide: dokumentasi-teknis/deployment.md
+      - Hasil Testing: dokumentasi-teknis/hasil-testing.md
+  - Pelatihan Pengguna:
+      - User Manual: pelatihan/user-manual.md
+      - Video Tutorial: pelatihan/video-tutorial.md
+      - Skenario Pelatihan: pelatihan/skenario-pelatihan.md
+      - Evaluasi Pelatihan: pelatihan/evaluasi-pelatihan.md
+  - Transfer Knowledge:
+      - Serah Terima: transfer-knowledge/serah-terima.md
+      - FAQ dan Troubleshooting: transfer-knowledge/faq-troubleshooting.md
+      - Pemeliharaan Sistem: transfer-knowledge/pemeliharaan.md
