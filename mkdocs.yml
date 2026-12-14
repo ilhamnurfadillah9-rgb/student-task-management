@@ -34,7 +34,6 @@ nav:
   - Beranda: index.md
   - Dokumentasi Teknis:
       - Arsitektur dan Kebutuhan: dokumentasi-teknis/arsitektur.md
-      - Dokumentasi API: dokumentasi-teknis/api.md
       - Deployment Guide: dokumentasi-teknis/deployment.md
       - Hasil Testing: dokumentasi-teknis/hasil-testing.md
   - Pelatihan Pengguna:
